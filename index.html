@@ -1,0 +1,225 @@
+<!doctype html>
+<html lang="en-CA">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#121410">
+  <title>Pureblack Fabric | Off-grid LoRa mesh firmware</title>
+  <meta name="description" content="Explore Pureblack Fabric, LoRa mesh firmware based on Meshtastic. See encrypted off-grid messaging, PRV screenshots, and supported radio hardware.">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <link rel="canonical" href="https://pureblack-ca.github.io/pureblack-fabric-site/">
+  <link rel="icon" href="./assets/favicon.png" type="image/png">
+  <link rel="stylesheet" href="./assets/site.css">
+  <link rel="preload" href="./assets/adwaita-sans.woff2" as="font" type="font/woff2" crossorigin>
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="en_CA">
+  <meta property="og:site_name" content="Pureblack Fabric">
+  <meta property="og:title" content="Pureblack Fabric | Off-grid LoRa mesh firmware">
+  <meta property="og:description" content="Explore Pureblack Fabric, LoRa mesh firmware based on Meshtastic. See encrypted off-grid messaging, PRV screenshots, and supported radio hardware.">
+  <meta property="og:url" content="https://pureblack-ca.github.io/pureblack-fabric-site/">
+  <meta property="og:image" content="https://pureblack-ca.github.io/pureblack-fabric-site/assets/social-card.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Pureblack Fabric wordmark over an illustrated forest and river">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Pureblack Fabric | Off-grid LoRa mesh firmware">
+  <meta name="twitter:description" content="Explore Pureblack Fabric, LoRa mesh firmware based on Meshtastic. See encrypted off-grid messaging, PRV screenshots, and supported radio hardware.">
+  <meta name="twitter:image" content="https://pureblack-ca.github.io/pureblack-fabric-site/assets/social-card.jpg">
+  <meta name="twitter:image:alt" content="Pureblack Fabric wordmark over an illustrated forest and river">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebSite", "@id": "https://pureblack-ca.github.io/pureblack-fabric-site/#website", "url": "https://pureblack-ca.github.io/pureblack-fabric-site/", "name": "Pureblack Fabric", "inLanguage": "en-CA", "publisher": {"@id": "https://akitalabs.ca/#organization"}}, {"@type": "Organization", "@id": "https://akitalabs.ca/#organization", "name": "Akita Labs Inc.", "url": "https://akitalabs.ca/", "email": "info@akitalabs.ca", "address": {"@type": "PostalAddress", "streetAddress": "4551 Zimmerman Ave", "addressLocality": "Niagara Falls", "addressRegion": "ON", "addressCountry": "CA"}}, {"@type": "WebPage", "@id": "https://pureblack-ca.github.io/pureblack-fabric-site/#page", "url": "https://pureblack-ca.github.io/pureblack-fabric-site/", "name": "Pureblack Fabric | Off-grid LoRa mesh firmware", "description": "Explore Pureblack Fabric, LoRa mesh firmware based on Meshtastic. See encrypted off-grid messaging, PRV screenshots, and supported radio hardware.", "inLanguage": "en-CA", "isPartOf": {"@id": "https://pureblack-ca.github.io/pureblack-fabric-site/#website"}, "mainEntity": {"@id": "https://pureblack-ca.github.io/pureblack-fabric-site/#firmware"}}, {"@type": "SoftwareApplication", "@id": "https://pureblack-ca.github.io/pureblack-fabric-site/#firmware", "name": "Pureblack Fabric", "url": "https://pureblack-ca.github.io/pureblack-fabric-site/firmware/", "description": "LoRa mesh firmware based on Meshtastic with enrolled peers, encrypted sessions, and the PRV device interface.", "applicationCategory": "CommunicationApplication", "license": "https://www.gnu.org/licenses/gpl-3.0.html", "keywords": ["LoRa mesh", "Meshtastic firmware", "off-grid messaging", "PRV device interface", "encrypted radio messaging"], "image": [{"@type": "ImageObject", "contentUrl": "https://pureblack-ca.github.io/pureblack-fabric-site/assets/prv-status.png", "caption": "Battery, enrolled peer count, active sessions, and the age of the last GPS fix.", "name": "Status"}, {"@type": "ImageObject", "contentUrl": "https://pureblack-ca.github.io/pureblack-fabric-site/assets/prv-enrolled-peers.png", "caption": "Enrolled radios, key state, and how recently each peer was heard.", "name": "Enrolled peers"}, {"@type": "ImageObject", "contentUrl": "https://pureblack-ca.github.io/pureblack-fabric-site/assets/prv-mesh-observed.png", "caption": "An outside observation with an alias, signal quality, and location when available.", "name": "Mesh observed"}, {"@type": "ImageObject", "contentUrl": "https://pureblack-ca.github.io/pureblack-fabric-site/assets/prv-security.png", "caption": "Counters for blocked plaintext and failed handshakes, alongside channel utilization.", "name": "Security"}]}]}</script>
+  <script src="assets/screens.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="./" aria-label="Pureblack Fabric home">
+        <span class="brand-mark"><img src="./assets/pureblack-logo.svg" alt="" width="34" height="34"></span>
+        <span>Pureblack <strong>Fabric</strong></span>
+      </a>
+      <nav class="main-nav" aria-label="Main">
+        <a href="./" aria-current="page">Overview</a>
+        <a href="./#device-screens">Device screens</a>
+        <a href="./firmware/">Firmware</a>
+      </nav>
+      <a class="header-source" href="#contact">Contact <span aria-hidden="true">↓</span></a>
+    </div>
+  </header>
+  <main id="main" tabindex="-1">
+    <section class="hero" aria-labelledby="hero-title">
+      <img class="hero-terrain" src="assets/terrain.webp" width="1536" height="1024" alt="" fetchpriority="high">
+      <div class="wrap hero-inner">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="signal-dot" aria-hidden="true"></span> Off-grid LoRa firmware</p>
+          <h1 id="hero-title">Off grid.<br><span>On the mesh.</span></h1>
+          <p class="hero-summary">Pureblack Fabric brings encrypted messaging, location sharing, and radio diagnostics to off-grid LoRa networks.</p>
+          <div class="actions">
+            <a class="button button-primary" href="firmware/">Explore the firmware <span aria-hidden="true">↗</span></a>
+            <a class="button button-outline" href="#device-screens">See device screens <span aria-hidden="true">↓</span></a>
+          </div>
+        </div>
+        <div class="mesh-art" aria-hidden="true">
+          <div class="mesh-line mesh-line-a"></div>
+          <div class="mesh-line mesh-line-b"></div>
+          <div class="mesh-line mesh-line-c"></div>
+          <i class="mesh-point mesh-point-a"></i>
+          <i class="mesh-point mesh-point-b"></i>
+          <i class="mesh-point mesh-point-c"></i>
+          <i class="mesh-point mesh-point-d"></i>
+        </div>
+      </div>
+    </section>
+
+    <div class="overview-strip">
+      <dl class="wrap strip-inner">
+        <div><dt>Radio transport</dt><dd>LoRa mesh</dd></div>
+        <div><dt>Firmware base</dt><dd>Meshtastic</dd></div>
+        <div><dt>Release status</dt><dd><a href="firmware/#release-status">In validation <span aria-hidden="true">↗</span></a></dd></div>
+      </dl>
+    </div>
+
+    <section class="section wrap capabilities" id="capabilities" aria-labelledby="capabilities-title">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">What it does</p>
+          <h2 id="capabilities-title">Communication<br class="desktop-break"> beyond coverage.</h2>
+        </div>
+        <p>Pureblack Fabric builds on Meshtastic to connect supported, low-power radios directly. Use it to exchange short messages and location updates where cellular service and internet access are unavailable.</p>
+      </div>
+      <div class="feature-grid">
+        <article class="feature">
+          <span class="feature-icon" aria-hidden="true">⌁</span>
+          <h3>Off-grid messaging</h3>
+          <p>Send short text messages, share positions, and view telemetry over a decentralized radio mesh.</p>
+        </article>
+        <article class="feature">
+          <span class="feature-icon icon-identity" aria-hidden="true">◇</span>
+          <h3>Enrolled peers</h3>
+          <p>Pureblack identities (PBID) identify trusted peers. Encrypted sessions carry application traffic between enrolled radios.</p>
+        </article>
+        <article class="feature">
+          <span class="feature-icon icon-device" aria-hidden="true">▤</span>
+          <h3>On-device diagnostics</h3>
+          <p>Check battery, peer activity, GPS fix age, and security counters on radios with PRV device screens.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="screens section" id="device-screens" aria-labelledby="screens-title">
+      <div class="wrap">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">PRV device interface</p>
+            <h2 id="screens-title">A look at the radio.</h2>
+          </div>
+          <p>Four captures from the firmware renderer using simulated observations. The Tracker’s 160 × 80 display is shown at twice its native resolution.</p>
+        </div>
+        <div class="screens-grid">
+          <figure class="screen-card">
+            <a class="screen-link" href="assets/prv-status.png" data-title="Status" aria-label="Enlarge Status screenshot">
+              <img src="assets/prv-status.png" alt="PRV status screen with battery level, enrolled peers, sessions, and GPS age" width="320" height="160" loading="lazy" decoding="async">
+              <span aria-hidden="true">↗</span>
+            </a>
+            <figcaption>
+              <h3>Status</h3>
+              <p>Battery, enrolled peer count, active sessions, and the age of the last GPS fix.</p>
+            </figcaption>
+          </figure>
+          <figure class="screen-card">
+            <a class="screen-link" href="assets/prv-enrolled-peers.png" data-title="Enrolled peers" aria-label="Enlarge Enrolled peers screenshot">
+              <img src="assets/prv-enrolled-peers.png" alt="PRV peer list with key state and last-heard age" width="320" height="160" loading="lazy" decoding="async">
+              <span aria-hidden="true">↗</span>
+            </a>
+            <figcaption>
+              <h3>Enrolled peers</h3>
+              <p>Enrolled radios, key state, and how recently each peer was heard.</p>
+            </figcaption>
+          </figure>
+          <figure class="screen-card">
+            <a class="screen-link" href="assets/prv-mesh-observed.png" data-title="Mesh observed" aria-label="Enlarge Mesh observed screenshot">
+              <img src="assets/prv-mesh-observed.png" alt="PRV outside mesh observation with alias, signal-to-noise ratio, and coordinates" width="320" height="160" loading="lazy" decoding="async">
+              <span aria-hidden="true">↗</span>
+            </a>
+            <figcaption>
+              <h3>Mesh observed</h3>
+              <p>An outside observation with an alias, signal quality, and location when available.</p>
+            </figcaption>
+          </figure>
+          <figure class="screen-card">
+            <a class="screen-link" href="assets/prv-security.png" data-title="Security" aria-label="Enlarge Security screenshot">
+              <img src="assets/prv-security.png" alt="PRV security diagnostics with plaintext blocks, handshake failures, and channel utilization" width="320" height="160" loading="lazy" decoding="async">
+              <span aria-hidden="true">↗</span>
+            </a>
+            <figcaption>
+              <h3>Security</h3>
+              <p>Counters for blocked plaintext and failed handshakes, alongside channel utilization.</p>
+            </figcaption>
+          </figure>
+        </div>
+        <dialog class="screen-dialog" aria-labelledby="screen-dialog-title">
+          <div class="dialog-top">
+            <h3 id="screen-dialog-title">Device screen</h3>
+            <form method="dialog">
+              <button class="dialog-button" type="submit" aria-label="Close screenshot" autofocus>×</button>
+            </form>
+          </div>
+          <img class="dialog-image" src="assets/prv-status.png" width="320" height="160" alt="" loading="lazy">
+          <div class="dialog-bottom">
+            <p class="dialog-caption" aria-live="polite"></p>
+            <div class="dialog-controls">
+              <button class="dialog-button" data-move="-1" type="button" aria-label="Previous screenshot">←</button>
+              <button class="dialog-button" data-move="1" type="button" aria-label="Next screenshot">→</button>
+            </div>
+          </div>
+        </dialog>
+      </div>
+    </section>
+
+    <section class="section next-section">
+      <div class="wrap next-inner">
+        <div>
+          <p class="eyebrow">Get started</p>
+          <h2>Find your firmware target.</h2>
+          <p>Check board compatibility and the latest recorded hardware validation.</p>
+        </div>
+        <div class="actions">
+          <a class="button button-primary" href="firmware/">Firmware guide <span aria-hidden="true">↗</span></a>
+          <a class="button button-outline" href="firmware/#release-status">Release status <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+  <footer class="site-footer" id="contact">
+    <div class="wrap footer-inner">
+      <div class="footer-brand">
+        <a class="brand" href="./" aria-label="Pureblack Fabric home">
+          <span class="brand-mark"><img src="./assets/pureblack-logo.svg" alt="" width="34" height="34"></span>
+          <span>Pureblack <strong>Fabric</strong></span>
+        </a>
+        <p>Off-grid LoRa mesh firmware.</p>
+      </div>
+      <div>
+        <h2>Project</h2>
+        <ul>
+          <li><a href="./firmware/">Firmware &amp; compatibility</a></li>
+          <li><a href="./#device-screens">PRV device screens</a></li>
+          <li><a href="./firmware/#release-status">Release status</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2><a href="https://akitalabs.ca/">Akita Labs Inc. <span aria-hidden="true">↗</span></a></h2>
+        <address>
+          4551 Zimmerman Ave<br>
+          Niagara Falls, Ontario, Canada<br>
+          <a href="mailto:info@akitalabs.ca">info@akitalabs.ca</a>
+        </address>
+      </div>
+    </div>
+    <div class="wrap footer-bottom">
+      <a href="https://www.gnu.org/licenses/gpl-3.0.html">Firmware license · GNU GPL v3</a>
+      <a href="./llms.txt">Plain-text site guide</a>
+    </div>
+  </footer>
+</body>
+</html>

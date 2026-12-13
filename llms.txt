@@ -1,0 +1,14 @@
+# Pureblack Fabric
+
+> Pureblack Fabric is LoRa mesh firmware based on Meshtastic. It supports off-grid messaging, location sharing, encrypted sessions for enrolled peers, and on-device diagnostics.
+
+## Project pages
+
+- [Project overview](https://pureblack-ca.github.io/pureblack-fabric-site/): Off-grid networking, peer enrollment, and device diagnostics.
+- [PRV device screenshots](https://pureblack-ca.github.io/pureblack-fabric-site/#device-screens): Real firmware renderer captures using simulated observations.
+- [Firmware and radio compatibility](https://pureblack-ca.github.io/pureblack-fabric-site/firmware/): Example build targets, validation status, PureblackOS integration, and FAQ.
+
+## License and contact
+
+- [GNU GPL v3](https://www.gnu.org/licenses/gpl-3.0.html): Pureblack Fabric firmware license.
+- [Akita Labs Inc.](https://akitalabs.ca/): 4551 Zimmerman Ave, Niagara Falls, Ontario, Canada. Email info@akitalabs.ca.

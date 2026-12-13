@@ -1,0 +1,21 @@
+<?xml version='1.0' encoding='utf-8'?>
+<urlset xmlns:image="http://www.google.com/schemas/sitemap-image/1.1" xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url>
+    <loc>https://pureblack-ca.github.io/pureblack-fabric-site/</loc>
+    <image:image>
+      <image:loc>https://pureblack-ca.github.io/pureblack-fabric-site/assets/prv-status.png</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://pureblack-ca.github.io/pureblack-fabric-site/assets/prv-enrolled-peers.png</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://pureblack-ca.github.io/pureblack-fabric-site/assets/prv-mesh-observed.png</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://pureblack-ca.github.io/pureblack-fabric-site/assets/prv-security.png</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://pureblack-ca.github.io/pureblack-fabric-site/firmware/</loc>
+  </url>
+</urlset>

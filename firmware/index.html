@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="en-CA">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#121410">
+  <title>Firmware &amp; Radio Compatibility | Pureblack Fabric</title>
+  <meta name="description" content="Find Pureblack Fabric LoRa firmware build targets, Heltec LoRa V3 validation status, and answers about Meshtastic, PureblackOS, and the PRV device interface.">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <link rel="canonical" href="https://pureblack-ca.github.io/pureblack-fabric-site/firmware/">
+  <link rel="icon" href="../assets/favicon.png" type="image/png">
+  <link rel="stylesheet" href="../assets/site.css">
+  <link rel="preload" href="../assets/adwaita-sans.woff2" as="font" type="font/woff2" crossorigin>
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="en_CA">
+  <meta property="og:site_name" content="Pureblack Fabric">
+  <meta property="og:title" content="Firmware &amp; Radio Compatibility | Pureblack Fabric">
+  <meta property="og:description" content="Find Pureblack Fabric LoRa firmware build targets, Heltec LoRa V3 validation status, and answers about Meshtastic, PureblackOS, and the PRV device interface.">
+  <meta property="og:url" content="https://pureblack-ca.github.io/pureblack-fabric-site/firmware/">
+  <meta property="og:image" content="https://pureblack-ca.github.io/pureblack-fabric-site/assets/social-card.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Pureblack Fabric wordmark over an illustrated forest and river">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Firmware &amp; Radio Compatibility | Pureblack Fabric">
+  <meta name="twitter:description" content="Find Pureblack Fabric LoRa firmware build targets, Heltec LoRa V3 validation status, and answers about Meshtastic, PureblackOS, and the PRV device interface.">
+  <meta name="twitter:image" content="https://pureblack-ca.github.io/pureblack-fabric-site/assets/social-card.jpg">
+  <meta name="twitter:image:alt" content="Pureblack Fabric wordmark over an illustrated forest and river">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebSite", "@id": "https://pureblack-ca.github.io/pureblack-fabric-site/#website", "url": "https://pureblack-ca.github.io/pureblack-fabric-site/", "name": "Pureblack Fabric", "inLanguage": "en-CA", "publisher": {"@id": "https://akitalabs.ca/#organization"}}, {"@type": "Organization", "@id": "https://akitalabs.ca/#organization", "name": "Akita Labs Inc.", "url": "https://akitalabs.ca/", "email": "info@akitalabs.ca", "address": {"@type": "PostalAddress", "streetAddress": "4551 Zimmerman Ave", "addressLocality": "Niagara Falls", "addressRegion": "ON", "addressCountry": "CA"}}, {"@type": "WebPage", "@id": "https://pureblack-ca.github.io/pureblack-fabric-site/firmware/#page", "url": "https://pureblack-ca.github.io/pureblack-fabric-site/firmware/", "name": "Firmware & Radio Compatibility | Pureblack Fabric", "description": "Find Pureblack Fabric LoRa firmware build targets, Heltec LoRa V3 validation status, and answers about Meshtastic, PureblackOS, and the PRV device interface.", "inLanguage": "en-CA", "isPartOf": {"@id": "https://pureblack-ca.github.io/pureblack-fabric-site/#website"}, "mainEntity": {"@id": "https://pureblack-ca.github.io/pureblack-fabric-site/#firmware"}, "breadcrumb": {"@id": "https://pureblack-ca.github.io/pureblack-fabric-site/firmware/#breadcrumbs"}}, {"@type": "SoftwareApplication", "@id": "https://pureblack-ca.github.io/pureblack-fabric-site/#firmware", "name": "Pureblack Fabric", "url": "https://pureblack-ca.github.io/pureblack-fabric-site/firmware/", "description": "LoRa mesh firmware based on Meshtastic with enrolled peers, encrypted sessions, and the PRV device interface.", "applicationCategory": "CommunicationApplication", "license": "https://www.gnu.org/licenses/gpl-3.0.html", "keywords": ["LoRa mesh", "Meshtastic firmware", "off-grid messaging", "PRV device interface", "encrypted radio messaging"], "image": [{"@type": "ImageObject", "contentUrl": "https://pureblack-ca.github.io/pureblack-fabric-site/assets/prv-status.png", "caption": "Battery, enrolled peer count, active sessions, and the age of the last GPS fix.", "name": "Status"}, {"@type": "ImageObject", "contentUrl": "https://pureblack-ca.github.io/pureblack-fabric-site/assets/prv-enrolled-peers.png", "caption": "Enrolled radios, key state, and how recently each peer was heard.", "name": "Enrolled peers"}, {"@type": "ImageObject", "contentUrl": "https://pureblack-ca.github.io/pureblack-fabric-site/assets/prv-mesh-observed.png", "caption": "An outside observation with an alias, signal quality, and location when available.", "name": "Mesh observed"}, {"@type": "ImageObject", "contentUrl": "https://pureblack-ca.github.io/pureblack-fabric-site/assets/prv-security.png", "caption": "Counters for blocked plaintext and failed handshakes, alongside channel utilization.", "name": "Security"}]}, {"@type": "BreadcrumbList", "@id": "https://pureblack-ca.github.io/pureblack-fabric-site/firmware/#breadcrumbs", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Pureblack Fabric", "item": "https://pureblack-ca.github.io/pureblack-fabric-site/"}, {"@type": "ListItem", "position": 2, "name": "Firmware", "item": "https://pureblack-ca.github.io/pureblack-fabric-site/firmware/"}]}]}</script>
+
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="../" aria-label="Pureblack Fabric home">
+        <span class="brand-mark"><img src="../assets/pureblack-logo.svg" alt="" width="34" height="34"></span>
+        <span>Pureblack <strong>Fabric</strong></span>
+      </a>
+      <nav class="main-nav" aria-label="Main">
+        <a href="../">Overview</a>
+        <a href="../#device-screens">Device screens</a>
+        <a href="../firmware/" aria-current="page">Firmware</a>
+      </nav>
+      <a class="header-source" href="#contact">Contact <span aria-hidden="true">↓</span></a>
+    </div>
+  </header>
+  <main id="main" tabindex="-1">
+    <section class="guide-hero">
+      <div class="wrap">
+        <p class="eyebrow">Pureblack Fabric</p>
+        <h1>Firmware &amp;<br><span>compatibility.</span></h1>
+        <p>Pureblack Fabric is LoRa mesh firmware based on Meshtastic. Check the build target, radio features, and validation status for your board.</p>
+        <div class="actions">
+          <a class="button button-primary" href="#hardware">View radio hardware <span aria-hidden="true">↓</span></a>
+          <a class="button button-outline" href="#release-status">Read release status <span aria-hidden="true">↓</span></a>
+        </div>
+      </div>
+    </section>
+
+    <div class="wrap guide-layout">
+      <nav class="guide-nav" aria-label="On this page">
+        <a href="#hardware">Hardware</a>
+        <a href="#release-status">Release status</a>
+        <a href="#integration">Radio and host integration</a>
+        <a href="#questions">Common questions</a>
+      </nav>
+      <div class="guide-content">
+        <section id="hardware">
+          <p class="eyebrow">Build targets</p>
+          <h2>Radio hardware</h2>
+          <p>The firmware repository contains PlatformIO targets for multiple radio families. The boards below are examples with recorded builds. Each board’s GPS, display, and connectivity features depend on its hardware.</p>
+          <table>
+            <caption>Example PlatformIO build targets</caption>
+            <thead><tr><th scope="col">Board</th><th scope="col">Environment</th><th scope="col">Chip family</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">Heltec LoRa V3</th><td><code>heltec-v3</code></td><td>ESP32-S3</td></tr>
+              <tr><th scope="row">LILYGO T-Beam</th><td><code>tbeam</code></td><td>ESP32</td></tr>
+              <tr><th scope="row">RAK WisBlock Core RAK4631</th><td><code>rak4631</code></td><td>nRF52840</td></tr>
+              <tr><th scope="row">Raspberry Pi Pico</th><td><code>pico</code></td><td>RP2040</td></tr>
+              <tr><th scope="row">Raspberry Pi Pico 2</th><td><code>pico2</code></td><td>RP2350</td></tr>
+              <tr><th scope="row">RAK3172</th><td><code>rak3172</code></td><td>STM32WL</td></tr>
+            </tbody>
+          </table>
+          <p>Use the matching board environment and LoRa region. For builds from a firmware checkout, PlatformIO writes the board’s build artifacts to <code>.pio/build/&lt;environment&gt;/</code>.</p>
+        </section>
+
+        <section id="release-status">
+          <p class="eyebrow">Validation</p>
+          <h2>Release status</h2>
+          <div class="status-callout">
+            <p class="status-date">December 6, 2026 · Heltec LoRa V3</p>
+            <h3>Beta promotion is on hold.</h3>
+            <p>Firmware builds and host checks completed for the Heltec LoRa V3 validation bundle. An intermittent PureblackOS startup timeout and physical USB and LoRa acceptance checks remain open. Stability testing also remains open for the Tracker.</p>
+          </div>
+          <details>
+            <summary>What passed in the Heltec validation?</summary>
+            <p>The Heltec application, factory, and LittleFS images built successfully. The host-side checks covered the display renderer, radio USB backpressure, and the gateway’s bidirectional mutual TLS sessions and reconnects.</p>
+          </details>
+        </section>
+
+        <section id="integration">
+          <p class="eyebrow">System overview</p>
+          <h2>Radio and host integration</h2>
+          <p>Supported radios can operate on their own over LoRa. The optional USB-to-LAN gateway connects a USB-attached radio to PureblackOS over mutual TLS. In that setup, the gateway owns the serial connection and the dashboard connects through PureblackOS.</p>
+          <p>The PRV interface exposes status, enrolled peers, outside mesh observations, and security counters on supported displays. <a href="../#device-screens">View the firmware screenshots</a> to see the information available on the Tracker.</p>
+        </section>
+
+        <section id="questions">
+          <p class="eyebrow">FAQ</p>
+          <h2>Common questions</h2>
+          <details>
+            <summary>Does Pureblack Fabric need Wi-Fi or cellular service?</summary>
+            <p>Standalone radios exchange data over LoRa and can work without Wi-Fi, cellular service, or internet access. The optional PureblackOS gateway uses a local IP network to connect a host to its USB-attached radio.</p>
+          </details>
+          <details>
+            <summary>How does Pureblack Fabric relate to Meshtastic?</summary>
+            <p>Pureblack Fabric is a firmware fork of Meshtastic. It adds Pureblack identity addressing, encrypted sessions for enrolled peers, and PRV device screens and diagnostics. Pureblack-specific encrypted features require compatible firmware at both ends.</p>
+          </details>
+          <details>
+            <summary>What do the PRV screenshots show?</summary>
+            <p>They are captures from the firmware’s Tracker display renderer using simulated observations. The four frames show radio status, enrolled peers, outside mesh observations, and security diagnostics.</p>
+          </details>
+          <details>
+            <summary>Where can I report a firmware issue?</summary>
+            <p>Email <a href="mailto:info@akitalabs.ca">Akita Labs Inc.</a> with your radio model, firmware version, and a description of the issue.</p>
+          </details>
+        </section>
+      </div>
+    </div>
+
+  </main>
+  <footer class="site-footer" id="contact">
+    <div class="wrap footer-inner">
+      <div class="footer-brand">
+        <a class="brand" href="../" aria-label="Pureblack Fabric home">
+          <span class="brand-mark"><img src="../assets/pureblack-logo.svg" alt="" width="34" height="34"></span>
+          <span>Pureblack <strong>Fabric</strong></span>
+        </a>
+        <p>Off-grid LoRa mesh firmware.</p>
+      </div>
+      <div>
+        <h2>Project</h2>
+        <ul>
+          <li><a href="../firmware/">Firmware &amp; compatibility</a></li>
+          <li><a href="../#device-screens">PRV device screens</a></li>
+          <li><a href="../firmware/#release-status">Release status</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2><a href="https://akitalabs.ca/">Akita Labs Inc. <span aria-hidden="true">↗</span></a></h2>
+        <address>
+          4551 Zimmerman Ave<br>
+          Niagara Falls, Ontario, Canada<br>
+          <a href="mailto:info@akitalabs.ca">info@akitalabs.ca</a>
+        </address>
+      </div>
+    </div>
+    <div class="wrap footer-bottom">
+      <a href="https://www.gnu.org/licenses/gpl-3.0.html">Firmware license · GNU GPL v3</a>
+      <a href="../llms.txt">Plain-text site guide</a>
+    </div>
+  </footer>
+</body>
+</html>
